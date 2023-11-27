@@ -32,3 +32,14 @@ When that is done you can check the result in FMOD through playing your sound wh
 
 ### Conclusion
 In conclusion audio attenuation is the primary method of making sound feel realistic in a 3D space. Through usage of adjusing volume based on distance and mapping out certain frequencies you can create a more natural soundscape. 
+
+_Sources:_
+
+
+What is attenuation? the definition for attenuation. Music Production Glossary: Audio and Music Production Terms. (2023, October 6). https://musicproductionglossary.com/what-is-attenuation/ 
+
+Wikimedia Foundation. (2023, October 4). Attenuation. Wikipedia. https://en.wikipedia.org/wiki/Attenuation 
+
+Wikimedia Foundation. (2023b, October 8). Equal-loudness contour. Wikipedia. https://en.wikipedia.org/wiki/Equal-loudness_contour 
+
+Indomitable Music. (2021, October 8). Better distance attenuation in Fmod (why your rpg sounds bad). YouTube. https://www.youtube.com/watch?v=GD-p6mbo5Z4 

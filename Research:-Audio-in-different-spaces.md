@@ -1,4 +1,6 @@
-## What are the differences between playing audio in 2D space vs. 3D space, when should you use which and how to implement them through FMOD?
+## 2D vs. 3D audio
+
+### What are the differences between playing audio in 2D space vs. 3D space, when should you use which and how to implement them through FMOD?
 
 When a barebones sound effect is played it is often like it is played exactly at your location. This is often referenced as a 2D event. The core principle of a 2D event is that the audio does not take distance into account when it is played. The sound effect is static no matter where in the world it is played or where the player is located. This means that whenever a 2D event is played, regardless of where the player or sound is coming from, it will always sound the same. A 3D event is when space and distance is taken in to account when playing a sound. Depending on the location of the player and the sound that is being played, it can have varying results. This means the player can get a more accurate judgement of where the sound is coming from. Usually in sound design both these type of events are combined to create the full sound scape but when should we use either one?
 

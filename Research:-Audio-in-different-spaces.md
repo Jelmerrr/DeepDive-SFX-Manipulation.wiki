@@ -10,6 +10,7 @@ When 3D space gets included in sound effects there is a lot more depth that open
 
 ### Implementation
 FMOD seperates 2D and 3D into their seperate events. A 2D event is relatively simple. Upon creation you can drag in the sound file desired, tweak it around untill it fits in the game and then assign it to a bank. When planning to create a 3D event however there will be a few additional things that you need to keep in mind. 
+
 ![FMOD Event Creation](https://i.imgur.com/dP4T1H5.png)
 
 In the Master Track of the event the spatializer will be added upon creating a 3D event. The spatializer is a way for FMOD to communicate with the game engine of choice what the details are related to distance and orientation. You can decide the intensity of the fading and also set specific limiters on orientation. Additionally you can also set the distance when audio should fall-off or be at its strongest. ![Master Track](https://i.imgur.com/Q80T3m0.png) ![Override Distance](https://i.imgur.com/ZfK1p4w.png)

@@ -28,5 +28,7 @@ In conclusion which type of event you use depends on the situation and the goal 
 
 _Sources used for this article:_
 Mraz, R. (2023, May 4). The elements of video game audio - blog. Splice. https://splice.com/blog/elements-video-game-audio/ 
+
 Authoring Events. Fmod.com. (n.d.). https://www.fmod.com/docs/2.01/studio/authoring-events.html 
+
 FMOD Advanced Topics - Spatialization Options. Fmod.com. (n.d.). https://www.fmod.com/docs/2.02/studio/advanced-topics.html#spatialization-options 

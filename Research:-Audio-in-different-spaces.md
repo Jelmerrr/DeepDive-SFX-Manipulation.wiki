@@ -27,6 +27,7 @@ more detailed overview of implementing FMOD events in Unity reference to the wik
 In conclusion which type of event you use depends on the situation and the goal of the event. For events that are important for player feedback and UI it is recommended to use 2D events due to their consistency. For sound effects that are intended to be more immersive or require the player to know from which direction the sound came for 3D is the way to go. 3D events bring a level of immersion through dynamic audio panning based on the location and orientation of the player that is not possible to be replicated through 2D events.
 
 _Sources used for this article:_
+
 Mraz, R. (2023, May 4). The elements of video game audio - blog. Splice. https://splice.com/blog/elements-video-game-audio/ 
 
 Authoring Events. Fmod.com. (n.d.). https://www.fmod.com/docs/2.01/studio/authoring-events.html 

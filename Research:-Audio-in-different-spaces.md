@@ -13,10 +13,14 @@ FMOD seperates 2D and 3D into their seperate events. A 2D event is relatively si
 
 ![FMOD Event Creation](https://i.imgur.com/dP4T1H5.png)
 
-In the Master Track of the event the spatializer will be added upon creating a 3D event. The spatializer is a way for FMOD to communicate with the game engine of choice what the details are related to distance and orientation. You can decide the intensity of the fading and also set specific limiters on orientation. Additionally you can also set the distance when audio should fall-off or be at its strongest. ![Master Track](https://i.imgur.com/Q80T3m0.png) ![Override Distance](https://i.imgur.com/ZfK1p4w.png)
+In the Master Track of the event the spatializer will be added upon creating a 3D event. The spatializer is a way for FMOD to communicate with the game engine of choice what the details are related to distance and orientation. You can decide the intensity of the fading and also set specific limiters on orientation. Additionally you can also set the distance when audio should fall-off or be at its strongest. 
+
+![Master Track](https://i.imgur.com/Q80T3m0.png) 
+![Override Distance](https://i.imgur.com/ZfK1p4w.png)
 
 In the game engine of choice you can then implement the sound effects through FMOD sound emitters. In this example the game engine Unity is used. For a 
 more detailed overview of implementing FMOD events in Unity reference to the wiki page(TODO: Add link). Additionally for a 3D event you can see in-editor how big the distance of a sound will be. This helps give a good overview and idea of how it will sound like before actual testing.
+
 ![Showcase of a 3D event in-editor](https://i.imgur.com/lFrDMLQ.png)
 
 ### Conclusion

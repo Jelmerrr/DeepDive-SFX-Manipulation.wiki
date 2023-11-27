@@ -11,7 +11,7 @@ Audio attenuation is usefull to make how sound traverse the 3D space more realis
 Through using audio attenuation to gradually fade out frequencies the overall soundscape becomes percieved as less loud and easier to follow. Certain frequencies and sound preassure levels are precieved differently which can be seen in an equal-loudness contour.
 
 ![Equal-loudness contour](https://musicproductionglossary.com/wp-content/uploads/2023/02/what-is-attenuation-1024x742.jpg.webp)
-_The image above showcases a Fletcher Munsom curve, it showcases how loud frequencies are percieved, if you want two frequencies to sound the same you need to play them at different amplitudes so they allign.__
+_The image above showcases a Fletcher Munsom curve, it showcases how loud frequencies are percieved, if you want two frequencies to sound the same you need to play them at different amplitudes so they allign._
 
 ### How to implement audio attenuation in FMOD?
 Adding audio attenuation in FMOD is quite simple when working with 3D events. FMOD handles a lot of the dirty work already in the spatializer. 

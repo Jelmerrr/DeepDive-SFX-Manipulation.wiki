@@ -5,7 +5,7 @@ In the world of sound design there are various effects and tricks people use to 
 ### What is EQ?
 An equalizer or EQ for short is a module that can modulate the amplitude (volume) of different frequencies. Through the use of highpass and lowpass filters a sound designer can choose to make certain frequency ranges sound louder and others sound more softer. This can be used for various effects but is mostly used to increase the harmonics of a soundscape and make everything more balanced. EQ can also be used to filter out unwanted frequencies present in a given recording. However do keep in mind EQ can not magically fix everything.
 
-[https://www.youtube.com/watch?v=ZfB2JUcREaI](Showcasing EQ on a wind SFX) 
+[Showcase EQ](https://www.youtube.com/watch?v=ZfB2JUcREaI)
 
 ### How to implement EQ in FMOD?
 Implementing EQ in FMOD is straightforward if you understand what EQ is. Under the audio track right click to add the "Multiband EQ" effect.

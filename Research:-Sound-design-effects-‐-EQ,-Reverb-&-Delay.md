@@ -27,3 +27,33 @@ Similar to EQ reverb is added as an effect on the audio track. However reverb ha
 When the reverb effect is added you can adjust various parameters. As mentioned before the wetness or dryness can be adjusted but additionally things such as decay or gain are also available to be tinkered with.
 
 ![reverb](https://i.imgur.com/eELKWMG.png)
+
+### What is delay?
+Last but not least there is delay. Delay is an effect based around time. It attempts to recreate echo-ey effects through duplicating the played sound. These duplication then gradually get less noticeable over time creating this fade out echo effect. Delay in music is often synced according to a given musical notation but for SFX the delay is often used to create a bit more of a chaotic soundscape.
+
+### How to implement delay in FMOD?
+As with all the other effects delay is another effect module in FMOD. Simply add it to a given audio track and the delay preset is added.
+
+![adding delay](https://i.imgur.com/nMon7Wm.png)
+
+Upon adding the delay module you can once agian see the dryness and wetness levels. Similarly to reverb they manage how much of the sound gets changed based on how much wetness you desire. Additionally you can adjust the delay time in ms. This means you can get very specific with how much echo you wish to create. Lastly you can adjust the level of feedback each time the sound is repeated. More feedback means the sound is repeated more and less feedback means the sound fades out faster.
+
+![delay panel](https://i.imgur.com/wGGc26b.png)
+
+### Conclusion
+In conclusion these effects can all be used as a standalone to create interesting effects. However their real strength is revealed when you use these effects together to create much more realistic sounding SFX. For each project and sound there are different parameters needed to be set. It is the job of the sound designer to carefully adjust each parameter untill the desired result is obtained.
+
+_Sources:_
+
+
+EQ explained - the basics. Armada Music. (n.d.). https://www.armadamusic.com/university/music-production-articles/eq-explained-the-basics 
+
+Coen, O. (2018, September 24). EQ as a Sound Design Tool. Designing Sound. https://designingsound.org/2018/09/24/eq-as-a-sound-design-tool/ 
+
+Shimazu, H. (2023, July 20). What are harmonics?. Splice. https://splice.com/blog/what-are-harmonics/ 
+
+Yocum, M. (2022, June 13). How to use reverb in your sound design. Pro Sound Effects Blog - Sound Design Stories &amp; Resources. https://blog.prosoundeffects.com/how-to-use-reverb-in-your-sound-design 
+
+Audio Mixing. (2023, March 30). How do you balance the wet and dry signals of reverb and delay to achieve clarity and cohesion?. Reverb and Delay Basics for Beginners: How to Balance Wet and Dry Signals. https://www.linkedin.com/advice/0/how-do-you-balance-wet-dry-signals-reverb-delay-achieve#:~:text=The%20wet%20signal%20is%20the,the%20vocal%20sound%20without%20reverb. 
+
+Sones, Z. (2022, July 8). What is delay?. The Beat: A Blog by PremiumBeat. https://www.premiumbeat.com/blog/what-is-delay/ 

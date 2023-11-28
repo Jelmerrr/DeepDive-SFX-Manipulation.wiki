@@ -15,3 +15,15 @@ Implementing EQ in FMOD is straightforward if you understand what EQ is. Under t
 When selected it will give a graph with at the bottom a few points you can select ranging from A to E. These points are filters, upon creation FMOD will ad a basic lowpass filter that filters out the higher frequencies. You can dynamically adjust these filters and mess around with them to create the effect you desire.
 
 ![Crazy EQ](https://i.imgur.com/iJYs1af.png)
+
+### What is reverb?
+Reverb attempts to immitate sound reflecting off of different surfaces and back into our ears. Reverb is integral when it comes to creating an immersive and realistic soundscape. In most use cases, reverb is used to create a sense of depth through this immitation of reflection. Reverb has both a dry and a wet component. The dry sound of reverb is the original sound without reverb. The wet sound is the sound with the reverb attached to it. You can carefully adjust how dry or wet the reverb should be to immitate the room your sound is played in.
+
+### How to implement reverb in FMOD?
+Similar to EQ reverb is added as an effect on the audio track. However reverb has a lot more knobs to play around with as a sound designer.
+
+![insert reverb](https://i.imgur.com/R2zwRrc.png)
+
+When the reverb effect is added you can adjust various parameters. As mentioned before the wetness or dryness can be adjusted but additionally things such as decay or gain are also available to be tinkered with.
+
+![reverb](https://i.imgur.com/eELKWMG.png)

@@ -21,7 +21,7 @@ In the Master Track of the event the spatializer will be added upon creating a 3
 ![Override Distance](https://i.imgur.com/ZfK1p4w.png)
 
 In the game engine of choice you can then implement the sound effects through FMOD sound emitters. In this example the game engine Unity is used. For a 
-more detailed overview of implementing FMOD events in Unity reference to the wiki page(TODO: Add link). Additionally for a 3D event you can see in-editor how big the distance of a sound will be. This helps give a good overview and idea of how it will sound like before actual testing.
+more detailed overview of implementing FMOD events in Unity reference to the wiki page https://github.com/Jelmerrr/DeepDive-SFX-Manipulation/wiki/Documentation:-Adding-FMOD-events-in-Unity. Additionally for a 3D event you can see in-editor how big the distance of a sound will be. This helps give a good overview and idea of how it will sound like before actual testing.
 
 ![Showcase of a 3D event in-editor](https://i.imgur.com/lFrDMLQ.png)
 
